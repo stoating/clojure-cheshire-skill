@@ -1,0 +1,4 @@
+{
+  "name": "cheshire",
+  "description": "Clojure Cheshire skill — generate-string, parse-string, encode, decode, custom encoders, JSONable protocol, add-encoder, factory options, lazy parsing, SMILE, CBOR, key-fn, date encoding, and pretty-printing JSON in Clojure."
+}

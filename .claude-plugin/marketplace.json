@@ -1,0 +1,16 @@
+{
+  "name": "clojure-cheshire-skill",
+  "metadata": {
+    "description": "Clojure Cheshire skill set for AI coding agents — JSON/SMILE/CBOR encoding and decoding, custom encoders, factory configuration, lazy parsing, and common anti-patterns."
+  },
+  "owner": {
+    "name": "stoating"
+  },
+  "plugins": [
+    {
+      "name": "cheshire",
+      "source": "./plugins/cheshire",
+      "description": "Clojure Cheshire skill — generate-string, parse-string, encode, decode, custom encoders, JSONable protocol, add-encoder, factory options, lazy parsing, SMILE, CBOR, key-fn, date encoding, and pretty-printing JSON in Clojure."
+    }
+  ]
+}
